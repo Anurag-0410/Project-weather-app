@@ -49,18 +49,12 @@ The application allows users to search for any location and instantly view curre
 
 ## 📂 Project Structure
 
-├── index.html 
-  
-├── style.css  
-  
-├── script.js
-
-├── assets/
-
- │ └── images/
-
- │ └── fonts/
-
+├── index.html      
+├── style.css      
+├── script.js      
+├── assets/     
+│  └── images/      
+ │  └── fonts/    
 └── README.md
 
 ---
